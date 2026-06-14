@@ -1,0 +1,3 @@
+/home/kempt_on/sparky-home/lab/Zeus_Spark/build/CMakeFiles/zeus_spark.dir
+/home/kempt_on/sparky-home/lab/Zeus_Spark/build/CMakeFiles/edit_cache.dir
+/home/kempt_on/sparky-home/lab/Zeus_Spark/build/CMakeFiles/rebuild_cache.dir
